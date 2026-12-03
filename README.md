@@ -7,8 +7,6 @@ I build iOS apps with **Swift**, **SwiftUI**, and **UIKit**.
 
 Currently exploring backend development with **FastAPI** and **PostgreSQL**.
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=dwhao84&theme=0)](https://git-wrapped.com/profiles/dwhao84)
-
 ---
 
 ## GitHub Stats
