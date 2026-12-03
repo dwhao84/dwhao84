@@ -25,3 +25,5 @@ If you like my work, you can support me here:
 <a href="https://www.buymeacoffee.com/Dawei_dev84">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-violet.png" alt="Buy Me A Coffee" style="height: 45px; width: 165px;">
 </a>
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=dwhao84&theme=0)](https://git-wrapped.com/profiles/dwhao84)
